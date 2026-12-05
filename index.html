@@ -1,0 +1,194 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ASIN 广告工作台 · 卖家试用原型</title><style>
+:root{--ink:#10253b;--sub:#506880;--line:#dce5f0;--navy:#102943;--blue:#1859cf;--tint:#edf4ff;--bg:#f2f6fb;--amber:#90551b;--ice:#f8fafd}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.52 "Noto Sans CJK SC","Microsoft Yahei","PingFang SC",sans-serif} button,input,select,textarea{font:inherit}button{cursor:pointer}h1,h2,h3,p{margin:0}main{max-width:1370px;margin:auto;padding:23px 38px 36px}.bar{background:var(--navy);color:#fff}.nav{max-width:1370px;margin:auto;padding:16px 38px;display:flex;align-items:center;justify-content:space-between;gap:14px}.logo{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.35px}.mark{background:#3279fc;border-radius:9px;width:33px;height:33px;display:grid;place-items:center;font:700 18px system-ui}.topright{color:#d0dff1;font-size:13px}.tag{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:1.8px;color:#527093;margin-bottom:5px}.intro{display:flex;justify-content:space-between;gap:14px;align-items:end;margin:0 0 15px}h1{font-size:29px;letter-spacing:-.6px}.steps{font-size:13px;color:var(--sub)}.steps strong{color:var(--blue)}.card{background:white;border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 9px #1d4d8410;padding:17px 18px}.overview{display:grid;grid-template-columns:1.1fr 1.9fr;gap:18px;align-items:center;margin-bottom:14px}.product{display:flex;gap:11px;align-items:center}.product label{display:block;font-size:12px;color:var(--sub);margin-bottom:2px}select,input,textarea{max-width:100%;min-width:0;border:1px solid #bccbdb;border-radius:7px;background:#fff;color:var(--ink);padding:7px 9px}.overview select{width:245px;font-weight:650}.product-search{display:flex;gap:5px;flex-wrap:wrap}.product-search input{width:132px;font-size:12px}.meta{font:600 11px/1.6 system-ui;color:#58708a;margin-top:4px}.badge{border-radius:20px;background:#fff2e4;color:#975014;font-weight:700;white-space:nowrap;padding:5px 10px;font-size:13px}.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.num{border-left:1px solid var(--line);padding-left:12px}.num span{display:block;color:var(--sub);font-size:12px}.num b{font:700 23px/1.3 system-ui,sans-serif}.num:last-child b{color:#8f571f}.row{display:grid;grid-template-columns:minmax(0,0.81fr) minmax(0,1.19fr);gap:14px;align-items:start}.column{display:grid;gap:14px}.section{display:flex;align-items:center;gap:9px;margin-bottom:8px}h2{font-size:19px}.step{width:26px;height:26px;border-radius:7px;background:var(--tint);color:var(--blue);display:grid;place-items:center;font:700 12px system-ui}.hint,.micro{color:var(--sub);font-size:13px}.micro{font-size:12px}.rule{margin-top:10px}.form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 9px}.form label{font-weight:650;font-size:13px}.form input{display:block;width:100%;margin:3px 0 0;font:650 15px/1.4 system-ui;padding:8px 9px}.pill{font-size:12px;font-weight:700;color:#1a509f;background:#eaf2ff;padding:3px 8px;border-radius:20px;white-space:nowrap}.toggle{display:flex;align-items:center;gap:8px;font-weight:650;font-size:13px;margin-top:10px}.toggle input{accent-color:#2365e4;width:16px;height:16px}.modes{display:flex;gap:7px;margin:10px 0}.mode{border:1px solid #cdd9e8;background:#fff;color:#38506c;border-radius:8px;padding:6px 11px;font-weight:650;font-size:13px}.mode[aria-pressed="true"]{background:var(--tint);border-color:#a1bffc;color:var(--blue)}.recommend{border:1px solid #b7ccf7;background:#f5f8ff;border-radius:9px;padding:10px 12px}.recommend h3,.custom strong{font-size:15px}.recommend p,.custom p{font-size:12px;color:#475f7a;margin-top:4px}.recrow{display:flex;align-items:center;justify-content:space-between;gap:8px}.cells{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--ice);border-radius:8px;padding:9px;color:#3c5872;margin-top:9px;font-size:12px}.cells b{display:block;font-size:13px;color:var(--ink)}.execute{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.custom select{width:100%;margin:5px 0 1px}.warn{background:#fff4e6;color:#885119;padding:7px 10px;border-radius:7px;font-size:12px;font-weight:600;margin-top:8px}.history{background:#f8f9fc;border:1px solid #e0e8f2;border-radius:8px;padding:8px 10px;margin:8px 0}.link{background:transparent;border:none;color:var(--blue);padding:0;font-weight:700;font-size:13px}.footer{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px}.cta{border:0;background:#1c59cc;color:#fff;border-radius:8px;padding:8px 14px;font-weight:700;white-space:nowrap}.cta:disabled{opacity:.45;cursor:not-allowed}.notice{font-size:13px;color:#2a6653;margin-top:8px}.why{font-size:13px;color:#425c77;margin-top:8px}.why b{color:var(--ink)}dialog{border:1px solid var(--line);border-radius:12px;padding:20px;width:min(500px,calc(100% - 28px));color:var(--ink)}dialog input,dialog select,dialog textarea{width:100%;display:block;margin:7px 0}dialog::backdrop{background:#16355777}.history ul{margin:4px 0;padding-left:18px}[hidden]{display:none!important}
+@media(max-width:790px){main,.nav{padding-left:15px;padding-right:15px}.intro{display:block}.steps{margin-top:5px}.row,.overview{grid-template-columns:1fr}.overview{gap:13px}.numbers{gap:5px}.num{padding-left:6px}.num b{font-size:19px}.topright{font-size:10px}.footer{align-items:start}.overview select{width:200px}}
+.dashnav{max-width:1370px;padding:0 38px;margin:auto;display:flex;gap:7px;overflow:auto}.dashnav button{white-space:nowrap;background:none;color:#ccdaef;border:none;border-bottom:3px solid transparent;font-size:14px;font-weight:650;padding:9px 12px}.dashnav button[aria-current="page"]{color:white;border-bottom-color:#68a2ff;background:#ffffff0b}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:15px 0}.kpis article p{color:var(--sub);font-size:13px}.kpis strong{display:block;font:700 30px/1.35 system-ui;margin:3px 0}.watch-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0}.watch-tools select,.watch-tools input:not([type=checkbox]){font-size:13px}.watch-tools label{font-size:13px;color:var(--sub);white-space:nowrap}.watch-tools input[type=checkbox]{vertical-align:middle;accent-color:var(--blue)}.watch-table{overflow:auto}.watch-table table{width:100%;border-collapse:collapse;min-width:900px;text-align:left}.watch-table th{background:#f0f5fc;color:#496381;font-size:12px;padding:10px}.watch-table td{border-bottom:1px solid var(--line);padding:12px 10px;font-size:14px;white-space:nowrap}.watch-table .watch-name{font-size:14px;text-align:left;color:#164e9c}.watch-table .tagline{display:block;font-size:11px;margin-top:3px;color:var(--sub)}.watch-table .alert-acos{color:#a4571b}.watch-table .count{font-weight:700;font-family:system-ui,sans-serif}.card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:11px}.dashintro{display:flex;justify-content:space-between;gap:8px;align-items:flex-end}.dashintro p{color:var(--sub);font-size:13px;margin-top:5px}#manageWatch .watch-check{display:flex;gap:8px;align-items:center;margin:10px 0}#manageWatch .watch-check input{width:auto;margin:0;accent-color:var(--blue)}@media(max-width:790px){.dashnav{padding:0 15px}.kpis{gap:6px}.kpis .card{padding:10px 7px}.kpis article p{font-size:11px}.kpis strong{font-size:22px}.dashintro{align-items:flex-start}.dashintro h1{font-size:24px}.dashintro .cta{font-size:12px;padding:7px 9px}.watch-tools{gap:7px}}.pilot-hero{color:white;background:linear-gradient(116deg,#102b48,#17457b);border:1px solid #204b7b;border-radius:16px;padding:26px 26px 24px;margin-bottom:20px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center}.pilot-kicker{font:750 11px/1.5 system-ui;letter-spacing:2px;color:#a9d4ff;margin-bottom:6px}.pilot-hero h2{font-size:32px;letter-spacing:-.7px;line-height:1.22}.pilot-hero p:not(.pilot-kicker){color:#d6e7fb;font-size:14px;margin:7px 0 12px}.pilot-acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}.pilot-hero .cta{background:#fff;color:#144783}.pilot-hero .mode{background:transparent;border-color:#94b6df;color:#eef6ff}.pilot-steps{border:1px solid #527bad;border-radius:12px;padding:13px 16px;background:#ffffff0b;display:grid;gap:9px}.pilot-steps b{font-size:14px}.pilot-steps span{color:#dbeaff;font-size:13px;display:flex;gap:8px;align-items:center}.pilot-steps i{font:700 10px system-ui;color:white;background:#3c74b4;border-radius:5px;padding:5px 6px}.pilot-permissions{padding-left:19px;margin-bottom:12px}.pilot-permissions li{margin-bottom:10px}.pilot-permissions span{display:block;color:var(--sub);font-size:13px}.pilot-top-action{border:1px solid #86a7ca;background:transparent;color:#fff;border-radius:7px;padding:4px 9px;font-size:12px}.pilot-persp{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.pilot-box h2{margin-bottom:6px}.pilot-box article{border:1px solid var(--line);border-radius:9px;padding:12px;margin-top:10px}.pilot-box article h3{margin-bottom:5px}.pilot-card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.pilot-box .note{margin-top:9px;padding:10px 13px;border-left:3px solid #4680d9;background:var(--tint);border-radius:5px;font-size:13px}.pilot-audience{margin-bottom:14px}.pilot-audience .form{max-width:600px}.pilot-audience legend{font-weight:650}.pilot-chip{font-size:12px;white-space:nowrap;color:#285c94}.pilot-trust{margin-top:14px;background:#eef5ff;border:1px solid #d8e7ff;border-radius:10px;padding:10px 13px;font-size:13px;color:#335576}#pilotCopyStatus{margin-top:10px}#pilotRelabel{margin-bottom:8px}@media(max-width:790px){.pilot-hero{grid-template-columns:1fr;gap:13px;padding:16px}.pilot-hero h2{font-size:26px}.pilot-card-grid{grid-template-columns:1fr}.pilot-top-action{font-size:10px}}</style></head><body>
+<header class="bar"><div class="nav"><div class="logo"><span class="mark">A</span> ASIN 广告工作台</div><div class="topright"><button id="pilotAuthTop" class="pilot-top-action">了解店铺授权</button>　·　示例数据</div></div><div class="dashnav" role="navigation" aria-label="工作台导航"><button id="navDash" aria-current="page">监控总览</button><button id="navDetail">ASIN 诊断与策略</button><button id="navChanges">执行记录</button></div></header>
+<main id="dashView"><section class="pilot-hero" aria-labelledby="pilot-title">
+<div class="pilot-copy"><p class="pilot-kicker">SELLER BETA · 试用演示</p><h2 id="pilot-title">先找到哪款商品值得动，<br>再决定怎么投。</h2>
+<p>从 ASIN 出发，把销量、Listing 转化和广告花费放在一起。今天先用三款示例商品，亲自看一次诊断和策略预览。</p><div class="pilot-acts"><button class="cta" id="startPilot">用示例 ASIN 体验</button><button class="mode" id="pilotAuth">了解店铺授权</button></div></div>
+<div class="pilot-steps"><b>你可以试这条路径</b><span><i>01</i> 从总览挑一个 ASIN</span><span><i>02</i> 看系统为何建议改或不改</span><span><i>03</i> 审阅广告方案，不会提交 Amazon</span></div></section><div class="dashintro"><div><div class="tag">WORKSPACE / HOME</div><h1>ASIN 监控总览</h1><p>工作台默认首页 · 可点商品查看诊断与操作建议</p></div><button id="openWatch" class="cta">管理监控名单</button></div>
+<div class="kpis"><article class="card"><p>监控中的 ASIN</p><strong id="kpiWatched">3</strong><p>仅汇总已加入监控的商品</p></article><article class="card"><p>超过目标 ACOS</p><strong id="kpiAlerts">1</strong><p>不含主动取消约束的商品</p></article><article class="card"><p>待完成策略对比</p><strong id="kpiPending">1</strong><p>样本或观察周期不足</p></article></div>
+<section class="card"><div class="recrow"><h2>监控列表</h2><span class="pill">示例快照 · 12 月 4 日</span></div><div class="watch-tools"><input id="watchSearch" type="search" aria-label="查找监控商品" placeholder="商品名 / ASIN"><select id="watchMarket" aria-label="筛选站点"><option value="">全部站点</option><option value="US">美国站</option><option value="AU">澳洲站</option></select><label><input id="watchAlerts" type="checkbox"> 只看异常</label></div>
+<div class="watch-table"><table><thead><tr><th>商品 / 评级</th><th>流量（Sessions）</th><th>整体转化率</th><th>策略调整后 · 转化与单量</th><th>实际 ACOS</th><th>目标 ACOS</th></tr></thead><tbody id="watchRows"></tbody></table></div>
+<div class="card-foot"><p class="micro">整体转化按零售报表口径。前后变化不是因果结论；评级仍用精准大词单独对标。</p><span class="micro" id="watchCount"></span></div></section></main>
+<main id="changesView" hidden><div class="tag">WORKSPACE / ACTIVITY</div><h1>执行记录</h1><div class="card" style="margin-top:13px"><p class="hint">原型没有向 Amazon 提交任何操作。以下为虚构调整记录。</p><div id="changesList" class="history"></div></div></main>
+<dialog id="manageWatch"><h2>管理监控名单</h2><p class="hint">勾选要放进总览的 ASIN；取消勾选不会删除商品或修改广告。</p><form id="watchForm"><div id="watchChoices"></div><button type="button" class="mode" id="cancelWatch">取消</button> <button class="cta" type="submit">保存监控名单</button></form></dialog><main id="detailView" hidden><div class="intro"><div><div class="tag">ASIN WORKSPACE / 01</div><h1>广告策略设置</h1></div><div class="steps"><strong>01 目标 ACOS</strong>　›　02 策略组合　›　03 审阅执行方案</div></div>
+<section class="card overview"><div class="product"><div><label for="product">搜索并选择自家 ASIN · 美国站 USD</label><div class="product-search"><input type="search" id="search" aria-label="搜索商品名或 ASIN" placeholder="商品名 / ASIN"><select id="product"><option value="D">iPhone 16 Wallet Case</option><option value="A">iPhone 16 Slim Wallet Case</option><option value="X">iPhone 16 Travel Wallet Case</option></select></div><div class="meta" id="asinText">ASIN B0DEMO1601　·　报告示例：最近 4 个完整周</div></div><span class="badge" id="grade">D 级</span></div>
+<div class="numbers"><div class="num"><span>精准大词｜本 ASIN</span><b id="own">6.4%</b></div><div class="num"><span>同期同词｜市场</span><b id="market">9.1%</b></div><div class="num"><span>转化指数</span><b id="index">0.70×</b></div><div class="num"><span>实际 ACOS</span><b id="real">34.2%</b></div></div></section>
+<div id="pilotRelabel" class="pilot-persp" role="group" aria-label="ASIN 功能标签">
+<button class="mode pilot-tab" data-tab="pilotSearch" aria-pressed="true">搜索广告方案</button><button class="mode pilot-tab" data-tab="pilotListing" aria-pressed="false">Listing 优化</button><button class="mode pilot-tab" data-tab="pilotDisplay" aria-pressed="false">展示广告测试</button><button class="mode pilot-tab" data-tab="pilotAudience" aria-pressed="false">人群加价</button></div><div id="pilotSearch"><div class="row"><div class="column">
+<section class="card"><div class="section"><span class="step">01</span><h2>目标 ACOS 与预算</h2></div>
+<p class="hint">目标 ACOS 是卖家要填的第一项，不替卖家预设。</p>
+<div class="form"><label>目标 ACOS（必填，%）<input id="acos" type="number" min="0.01" step="0.01" placeholder="请输入"></label><label>Amazon 日预算（USD）<input id="amount" type="number" min="0.01" step="0.01" placeholder="请输入"></label></div>
+<label class="toggle"><input type="checkbox" id="optout">主动取消本 ASIN 的目标 ACOS 约束</label><p class="micro rule" id="opttext">选择任何策略都不会自动取消。实际 ACOS 会继续显示。</p><p class="micro rule">预算分配到本 ASIN 的相关广告活动。后台日预算不等于实际每日花费硬上限。</p></section>
+<section class="card"><div class="section"><h2>Listing 评级依据</h2></div><p class="hint" id="basis">精准大词的购买次数 ÷ 商品点击次数；市场与本 ASIN 用同一站点、同词、同期口径。自然和付费不拆分。</p><div class="history"><div class="recrow"><span class="micro" id="gradeHistory">系统 D · 当前采用 D · 暂无人工调整</span><button class="link" id="change">手动改级</button></div><ul class="micro" id="logs" hidden></ul></div><p class="micro">改级必须填 Comment。保留原评级、调整后评级、操作者与时间。</p></section>
+</div><div class="column"><section class="card"><div class="section"><span class="step">02</span><h2>确认策略组合</h2></div><p class="hint">评级用于推荐，不限制卖家手动选择。</p><div class="modes"><button class="mode" id="default" aria-pressed="true">采用默认组合</button><button class="mode" id="manual" aria-pressed="false">手动选择</button></div>
+<div id="rec" class="recommend"><div class="recrow"><h3 id="recTitle">收缩低效流量＋修复后复测</h3><span class="pill">系统推荐</span></div><p id="recDesc">精准大词转化低于大盘。先保留有效核心词，缩减无效探索，再验证 Listing 或报价的改动。</p></div>
+<div id="custom" class="recommend custom" hidden><label for="strategy"><strong>你选择的策略</strong></label><select id="strategy"><option>单量优先放量</option><option>利润优先</option><option>维持核心＋小额拓展</option><option>收缩低效流量＋修复</option><option>新品验证</option><option>详情页防守测试</option></select><p id="manualDesc">按 Amazon 后台预算逐步放量，跟踪 ASIN 总订单与实际 ACOS。</p><div id="warning" class="warn">与系统推荐不同：核心词转化落后大盘。仍可选择，同时展示放量风险。</div></div>
+<div class="cells"><div><b>关键词与投放对象</b><span id="targets">保留已验证的精准词</span></div><div><b>预算与出价</b><span id="budgetRule">缩减低效探索，保留有效投放</span></div></div>
+</section><section class="card"><div class="section"><span class="step">03</span><h2>执行方案类型</h2></div><div class="execute"><button class="mode" aria-pressed="false">一次性调整</button><button class="mode" aria-pressed="true">限额测试</button><button class="mode" aria-pressed="false">滚动建议</button></div><p id="executionHint" class="hint">限定预算、观察指标和停止条件，审阅后再决定。</p></section></div></div>
+<div class="card footer"><div><strong id="footState">待填写目标 ACOS 和日预算</strong><p class="micro">下一步显示具体广告、修改前后及预算；本原型不会向 Amazon 提交。</p></div><button id="preview" class="cta">查看执行方案</button></div><p id="result" class="notice" hidden></p><section id="pilotReview" class="card pilot-box" hidden style="margin-top:10px"><div class="recrow"><h2>执行方案审阅</h2><span class="pill">模拟 · 不会提交 Amazon</span></div><p class="hint" id="pilotReviewDetail"></p><div class="pilot-acts"><button id="simulatePilot" class="cta">确认模拟</button></div><p id="pilotReviewStatus" class="note" hidden role="status"></p></section>
+</div>
+<section id="pilotListing" class="card pilot-box" hidden><h2>先修哪一个问题？</h2><p id="pilotListingVerdict" class="hint"></p><div class="pilot-card-grid">
+<article><h3>建议与依据</h3><p id="pilotListingAdvice"></p></article><article><h3>卖家反馈</h3><p class="hint">一次尽量只改一个变量。填写生效日期，复测结果才有对照。</p>
+<form id="pilotListingForm" class="form"><label>改了什么<select id="pilotEditType"><option>主图与卖点</option><option>价格／优惠</option><option>产品或规格说明</option></select></label><label>生效日期<input id="pilotEditDate" type="date" required value="2026-12-05"></label><button class="cta">标记已优化</button></form></article></div><p id="pilotListingResult" class="note" hidden role="status"></p>
+<details><summary>查看达到升档条件时的示例</summary><p class="hint">演示结果：系统评级 D → C，核心搜索词转化率 6.4% → 8.2%，同期同词大盘基本持平。人工评级不会被覆盖。</p></details></section>
+<section id="pilotDisplay" class="card pilot-box" hidden><h2>展示广告 · 一次验证一个问题</h2><p class="hint">两个方案分开测试。先看总单和利润，再看点击／浏览归因。</p><div class="pilot-card-grid">
+<article><h3>找回看过没买的人</h3><p>优先验证原 ASIN 的总订单有没有增长。没有可用人群时不启用。</p><div class="pilot-acts"><button class="mode" data-display="访客再营销">看再营销方案</button></div></article>
+<article><h3>守住自家详情页</h3><p>反复观察到竞品广告时，可用同品牌相关款或配件测试。看两款合计结果，不能保证占住广告位。</p><div class="pilot-acts"><button class="mode" data-display="详情页防守">看防守方案</button></div></article></div><p id="pilotDisplayResult" class="note" hidden role="status"></p>
+<details><summary>订单归因怎么显示？</summary><p class="hint">确认「搜索广告 → Display → 购买」的路径时，各记 0.5，总购买只记 1。路径不完整优先用可确认的最后有效触达；无法独立验证时只展示 Amazon 官方归因。此处仅展示规则，不读取真实数据。</p></details></section>
+<section id="pilotAudience" class="card pilot-box pilot-audience" hidden><h2>人群加价测试</h2><p class="hint">成熟 A 级是优先候选。关键词、基础出价和日预算先不动，一次只测一组。</p>
+<form id="pilotAudienceForm" class="form"><label>策略<select id="pilotAudienceType"><option>品牌互动回访（默认首测）</option><option>本 ASIN 加购未买（需 AMC）</option><option>高意向扩量</option><option>复购与配件</option></select></label><label>人群加价 %<input id="pilotBoost" type="number" min="1" max="50" step="1" value="10" required></label><button class="cta">预览人群测试</button></form><p id="pilotAudienceResult" class="note" hidden role="status"></p></section></main><dialog id="edit"><h2>手动修改 Listing 评级</h2><form id="gradeform"><label>新评级<select id="newgrade"><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>X</option></select></label><label>Comment（必填）<textarea id="comment" required rows="3" placeholder="说明你为什么改级"></textarea></label><button type="button" class="mode" id="cancel">取消</button> <button class="cta">保存修改记录</button></form></dialog>
+<dialog id="pilotAccess" aria-labelledby="access-title"><div class="tag">PRIVATE BETA / ACCESS</div><h2 id="access-title">先试原型，再决定是否授权</h2><p class="hint">这次演示不收账号、密码、密钥或店铺数据，也不会跳转到 Amazon 登录。</p><ul class="pilot-permissions">
+<li><b>Seller Central（未来由 Amazon 官方授权）</b><span>用于读取自家商品、销售与流量、Listing 和库存。品牌分析按账号权限读取。</span></li>
+<li><b>Amazon Ads（未来单独授权）</b><span>用于读取广告表现。真实广告变更不是试用前提，本演示没有写入能力。</span></li>
+<li><b>只读试点先确认范围</b><span>约定站点、要看的 ASIN 和用途，再走官方的授权流程。不需要把 Amazon 密码发给任何人。</span></li></ul><div class="pilot-acts"><button class="cta" id="copyInterest">复制试点意向</button><button class="mode" id="closePilotAccess">返回演示</button></div><p class="micro" id="pilotCopyStatus" aria-live="polite">复制后可自行发给邀请你的人；不会自动发送。</p></dialog><script>
+const $=id=>document.getElementById(id);
+const records={D:['B0DEMO1601','6.4%','9.1%','0.70×','34.2%'],A:['B0DEMO1602','12.0%','8.0%','1.50×','24.8%'],X:['B0DEMO1603','—','—','—','—']},audit={};
+try{Object.assign(audit,JSON.parse(localStorage.getItem('amz-ui-audit-v1')||'{}'))}catch{}
+const savedSettings={};
+const productList=[...$('product').options].map(o=>({val:o.value,title:o.textContent}));
+let currentASIN=$('product').value;
+$('search').oninput=()=>{
+ const query=$('search').value.trim().toLowerCase();
+ const all=productList.filter(x=>(x.title+' '+records[x.val][0]).toLowerCase().includes(query));
+ $('product').replaceChildren(...all.map(x=>new Option(x.title,x.val)));
+ if(all.some(x=>x.val===currentASIN)){$('product').value=currentASIN;return;}
+ if(all.length)$('product').onchange();
+};
+const recommendations={A:['核心词小步扩量','精准大词转化持续领先，优先扩展已有验证的流量。'],B:['保持核心＋小额拓展','核心流量表现稳定，小额验证新词或商品定向。'],C:['保留核心＋单项验证','先找到影响转化的环节，再验证一个变量。'],D:['收缩低效流量＋修复后复测','精准大词转化低于大盘。先保留有效核心词，缩减无效探索，再验证 Listing 或报价的改动。'],E:['停止扩量＋修复后复测','同词搜索转化明显落后，优先排查可售、Listing 与报价。'],X:['新品冷启动／先补数据','当前没有足够数据评级。确认可售后小额验证；如果是授权问题，先补数据。']};
+let manual=false,kind='限额测试';
+function render(){
+ const code=$('product').value||currentASIN,history=audit[code]||[],active=history.at(-1)?.after||code,[a,b,c,d,e]=records[code],chosen=recommendations[active];
+ $('asinText').textContent='ASIN '+a+'　·　报告示例：最近 4 个完整周';
+ $('grade').textContent=active==='X'?'X 未评级':active+' 级';
+ $('own').textContent=b;$('market').textContent=c;$('index').textContent=d;$('real').textContent=e;
+ $('recTitle').textContent=chosen[0];$('recDesc').textContent=chosen[1];
+ $('basis').textContent=code==='X'?'样本不足，暂不评级。缺权限或未同步，不视为零。':'精准大词的购买次数 ÷ 商品点击次数；市场与本 ASIN 用同一站点、同词、同期口径。自然和付费不拆分。';
+ $('gradeHistory').textContent='系统 '+code+' · 当前采用 '+active+(history.length?' · 有人工调整记录':' · 暂无人工调整');
+ $('logs').replaceChildren(...history.map(x=>{const n=document.createElement('li');n.textContent=x.before+' → '+x.after+' · 演示卖家 · '+x.time+' · '+x.comment;return n}));$('logs').hidden=!history.length;
+ $('default').setAttribute('aria-pressed',!manual);$('manual').setAttribute('aria-pressed',manual);$('custom').hidden=!manual;$('rec').hidden=manual;
+ const growth=manual&&$('strategy').value==='单量优先放量';
+ $('warning').hidden=!growth||active==='A';$('warning').textContent='与系统推荐不同：当前 '+active+' 级。仍可选择放量；风险和依据会写进执行方案。';
+ $('manualDesc').textContent=growth?'按 Amazon 后台预算逐步放量，跟踪 ASIN 总订单与实际 ACOS。':'使用卖家选择的方案，行动与风险会显示在执行预览。';
+ $('targets').textContent=growth?'核心词放量，泛词单列观察':'保留与验证高意图流量';
+ $('budgetRule').textContent=growth?'在日预算内分配放量':'控制探索预算，优先保留有效投放';
+ const validA=Number($('acos').value)>0,validB=Number($('amount').value)>0;
+ $('optout').disabled=!validA;if(!validA)$('optout').checked=false;
+ $('opttext').textContent=$('optout').checked?'卖家已主动取消 · 不用目标 ACOS 限制执行；继续显示实际 ACOS。':'选择任何策略都不会自动取消。实际 ACOS 会继续显示。';
+ $('preview').disabled=!(validA&&validB);$('footState').textContent=!validA?'先填写目标 ACOS':!validB?'再填写 Amazon 日预算':($('optout').checked?'ACOS 约束已取消':'目标 ACOS '+$('acos').value+'%')+' · 日预算 $'+$('amount').value+' USD';
+}
+$('default').onclick=()=>{manual=false;render()};$('manual').onclick=()=>{manual=true;render()};
+for(const id of ['strategy','optout'])$(id).onchange=render;
+$('product').onchange=()=>{
+ if(!$('product').value)return;
+ savedSettings[currentASIN]=[$('acos').value,$('amount').value,$('optout').checked,manual];
+ currentASIN=$('product').value;
+ const [a,b,c,d]=savedSettings[currentASIN]||['','',false,false];
+ $('acos').value=a;$('amount').value=b;$('optout').checked=c;manual=d;
+ $('result').hidden=true;render();
+};
+for(const id of ['acos','amount'])$(id).oninput=render;
+for(const b of document.querySelectorAll('.execute button'))b.onclick=()=>{kind=b.textContent;for(const x of document.querySelectorAll('.execute button'))x.setAttribute('aria-pressed',x===b);$('executionHint').textContent={'一次性调整':'列清每项调整的广告对象与修改前后，确认后执行一次。','限额测试':'限定预算、观察指标和停止条件，审阅后再决定。','滚动建议':'按周期给后续建议，本原型不自动修改广告。'}[kind]};
+$('preview').onclick=()=>{const c=$('product').value||currentASIN;const g=audit[c]?.at(-1)?.after||c;$('result').textContent='审阅示例：'+(manual?$('strategy').value:recommendations[g][0])+' · '+kind+' · 日预算 $'+$('amount').value+' USD · '+($('optout').checked?'不设 ACOS 约束':'目标 ACOS '+$('acos').value+'%')+'。未向 Amazon 提交。';$('result').hidden=false};
+$('change').onclick=()=>{$('newgrade').value=$('product').value;$('comment').value='';$('edit').showModal()};$('cancel').onclick=()=>$('edit').close();
+$('gradeform').onsubmit=e=>{e.preventDefault();const code=$('product').value||currentASIN,txt=$('comment').value.trim();if(!txt){$('comment').reportValidity();return}const rows=audit[code]??=[];rows.push({before:rows.at(-1)?.after||code,after:$('newgrade').value,comment:txt,time:new Date().toLocaleString('zh-CN',{hour12:false})});try{localStorage.setItem('amz-ui-audit-v1',JSON.stringify(audit))}catch{}$('edit').close();render()};
+render();
+</script><script>
+const watchData={D:{site:'US',label:'美国站',session:'1,420',cv:'8.7%',before:'10.1% → 8.7%',units:'单量 +4% · 11 月 20 日调整',actual:'34.2%',target:'28%',alert:true,pending:false,change:'11 月 20 日 · 收缩低效流量＋复测'},
+A:{site:'US',label:'美国站',session:'2,360',cv:'10.2%',before:'11.6% → 10.2%',units:'单量 +16% · 11 月 18 日调整',actual:'24.8%',target:'已取消约束',alert:false,pending:false,change:'11 月 18 日 · 单量优先放量'},
+X:{site:'US',label:'美国站',session:'89',cv:'—',before:'待完成观察',units:'11 月 28 日开始新品测试',actual:'—',target:'30%',alert:false,pending:true,change:'11 月 28 日 · 新品冷启动'}};
+let watching=['D','A','X'];
+try{const w=JSON.parse(localStorage.getItem('amz-ui-watch-v1'));if(Array.isArray(w))watching=w.filter(x=>x in watchData)}catch{}
+function newNode(tag,t,cls){const el=document.createElement(tag);if(t!=null)el.textContent=t;if(cls)el.className=cls;return el;}
+function go(tab,choice){
+ $('dashView').hidden=tab!=='dash';$('detailView').hidden=tab!=='detail';$('changesView').hidden=tab!=='changes';
+ for(const [i,t] of [['navDash','dash'],['navDetail','detail'],['navChanges','changes']]){
+ if(t===tab)$(i).setAttribute('aria-current','page');else $(i).removeAttribute('aria-current');
+ }
+ if(choice){$('search').value='';$('search').oninput();$('product').value=choice;$('product').onchange();}
+ window.scrollTo(0,0);
+}
+function showWatch(){
+ $('kpiWatched').textContent=watching.length;$('kpiAlerts').textContent=watching.filter(v=>watchData[v].alert).length;$('kpiPending').textContent=watching.filter(v=>watchData[v].pending).length;
+ const term=$('watchSearch').value.trim().toLowerCase(),market=$('watchMarket').value,only=$('watchAlerts').checked;
+ const visible=watching.filter(v=>(!market||watchData[v].site===market)&&(!only||watchData[v].alert)&&(productList.find(x=>x.val===v).title+' '+records[v][0]).toLowerCase().includes(term)).sort((x,y)=>Number(watchData[y].alert)-Number(watchData[x].alert));
+ $('watchCount').textContent='显示 '+visible.length+' / '+watching.length+' 个 ASIN';
+ const area=$('watchRows');area.replaceChildren();
+ for(const v of visible){
+ const info=watchData[v],name=productList.find(x=>x.val===v).title,td=newNode('td'),link=newNode('button',name,'link watch-name');link.onclick=()=>go('detail',v);td.append(link,newNode('span',records[v][0]+' · '+info.label+' · '+(audit[v]?.at(-1)?.after||v),'tagline'));
+ const tr=newNode('tr'),tdDelta=newNode('td');tdDelta.append(newNode('span',info.before,'count'),newNode('span',info.units,'tagline'));
+ tr.append(td,newNode('td',info.session,'count'),newNode('td',info.cv,'count'),tdDelta,newNode('td',info.actual,info.alert?'count alert-acos':'count'),newNode('td',info.target));area.append(tr);
+ }
+ if(!visible.length){const row=newNode('tr'),empty=newNode('td','没有符合条件的 ASIN。');empty.colSpan=6;row.append(empty);area.append(row)}
+}
+$('navDash').onclick=()=>{showWatch();go('dash')};$('navDetail').onclick=()=>go('detail');$('navChanges').onclick=()=>go('changes');
+$('watchSearch').oninput=showWatch;$('watchMarket').onchange=showWatch;$('watchAlerts').onchange=showWatch;
+$('openWatch').onclick=()=>{
+ const area=$('watchChoices');area.replaceChildren();
+ for(const p of productList){const label=newNode('label',null,'watch-check'),box=newNode('input');box.type='checkbox';box.value=p.val;box.checked=watching.includes(p.val);label.append(box,newNode('span',p.title+' · '+records[p.val][0]));area.append(label)}
+ $('manageWatch').showModal();
+};
+$('cancelWatch').onclick=()=>$('manageWatch').close();
+$('watchForm').onsubmit=e=>{e.preventDefault();watching=[...$('watchChoices').querySelectorAll('input:checked')].map(x=>x.value);try{localStorage.setItem('amz-ui-watch-v1',JSON.stringify(watching))}catch{}$('manageWatch').close();showWatch()};
+$('changesList').replaceChildren(...Object.entries(watchData).map(([v,x])=>newNode('p',x.change+' · '+records[v][0])));
+showWatch();go('dash');
+</script><script>
+function openPilot(){$('pilotAccess').showModal()}
+$('pilotAuth').onclick=openPilot;$('pilotAuthTop').onclick=openPilot;
+$('closePilotAccess').onclick=()=>$('pilotAccess').close();
+$('copyInterest').onclick=async()=>{
+ const str='我试了 ASIN 广告工作台的演示，愿意聊聊只读试点。我们可以先确认站点、试用范围和 Amazon 官方授权步骤。';
+ const c=$('pilotCopyStatus');
+ try{await navigator.clipboard.writeText(str);c.textContent='试点意向已复制；可自行发给邀请你的人。没有自动发送。'}
+ catch{c.textContent=str+'（请手动复制；本页没有发送。）'}
+};
+function pilotTab(id){
+ for(const b of document.querySelectorAll('.pilot-tab')){b.setAttribute('aria-pressed',b.dataset.tab===id);$(b.dataset.tab).hidden=b.dataset.tab!==id;}
+}
+document.querySelectorAll('.pilot-tab').forEach(b=>b.onclick=()=>{pilotTab(b.dataset.tab);updatePilotListing()});
+function updatePilotListing(){
+ const type=$('product').value||'D';
+ const ans={
+ D:['D 级 · 核心大词 6.4%，同期同词大盘 9.1%。建议先验证 Listing，不直接把更多预算导进来。','示例诊断：流量意图可比但加购表现弱。先让主图明确 iPhone 16 兼容性和卡槽容量；不要同一周同时降价。'],
+ A:['A 级 · 核心大词 12.0%，同期同词大盘 8.0%。建议保留现有 Listing。','核心流量转化领先。想多拿单时，可以先审阅核心精准词或人群加价方案，不需要先换页面。'],
+ X:['X · 还没有足够的统一口径样本，不代表产品差。','先确认可售、商品信息完整，并用小额精准流量收集数据。']};
+ const [title,advice]=ans[type]||ans.D;
+ $('pilotListingVerdict').textContent=title;$('pilotListingAdvice').textContent=advice;
+}
+$('startPilot').onclick=()=>{go('detail','D');pilotTab('pilotListing');updatePilotListing()};
+function selectRefresh(){
+ updatePilotListing();
+ for(const id of ['pilotListingResult','pilotDisplayResult','pilotAudienceResult'])$(id).hidden=true;
+}
+$('product').addEventListener('change',selectRefresh);
+$('pilotListingForm').onsubmit=e=>{
+ e.preventDefault();const date=$('pilotEditDate').value;
+ if(!date)return;
+ const r=$('pilotListingResult');r.textContent='示例已记录：'+$('pilotEditType').value+' · '+date+
+ '。下一步观察至少 7 个完整日，并对照同词大盘。活动重叠或样本不足就保留待复评。';r.hidden=false;
+};
+document.querySelectorAll('[data-display]').forEach(b=>b.onclick=()=>{
+ const display=b.dataset.display,r=$('pilotDisplayResult');
+ r.textContent=display+' · 先记录基线，预算与停止条件待卖家审阅。'+
+ (display==='访客再营销'?'观察原 ASIN 总单、广告费和广告后利润。':'观察原 ASIN 与自家相关款合计单量，核对是否只是订单在品牌内转移。')+
+ ' 这是模拟方案，未提交。';r.hidden=false;
+});
+$('pilotAudienceForm').onsubmit=e=>{e.preventDefault();const r=$('pilotAudienceResult');
+ r.textContent=$('pilotAudienceType').value+' · 加价 '+$('pilotBoost').value+'% · 不增加日预算。'+
+ ($('pilotAudienceType').selectedIndex===1?'需要另行核对 AMC 权限和人群规模。':'确认店铺有可用人群后再决定是否启动。')+' 本演示未提交。';r.hidden=false;};
+const originalPreview=$('preview').onclick;
+$('preview').onclick=()=>{
+ originalPreview();
+ const chosen=$('product').value||'D', action=manual?$('strategy').value:recommendations[audit[chosen]?.at(-1)?.after||chosen][0];
+ const ac=$('optout').checked?'目标 ACOS 约束已取消':'目标 ACOS '+$('acos').value+'%';
+ $('pilotReviewDetail').textContent=records[chosen][0]+' · '+action+' · 日预算 USD '+$('amount').value+' · '+ac+
+ '。样例执行前需检查商品是否可售、活动是否只属于本 ASIN。若新建，先保存暂停活动。';
+ $('pilotReviewStatus').hidden=true;$('pilotReview').hidden=false;
+};
+$('simulatePilot').onclick=()=>{
+ const r=$('pilotReviewStatus');r.textContent='模拟已记录。没有创建、启用或修改任何真实广告。';r.hidden=false;
+};
+$('product').addEventListener('change',()=>{$('pilotReview').hidden=true});
+updatePilotListing();
+</script></body></html>
